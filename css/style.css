@@ -25,3 +25,14 @@ button { padding: 9px 14px; border: none; border-radius: 6px; background: #4f46e
 .actions { display: flex; gap: 6px; }
 .delete { background: #dc2626; }
 footer { text-align: center; padding: 16px; font-size: 14px; }
+/* Tablet */
+@media (max-width: 768px) {
+  .task-form { grid-template-columns: 1fr 1fr; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .task-form { grid-template-columns: 1fr; }
+  .task { flex-wrap: wrap; }
+  .title { flex-basis: 70%; }
+}
